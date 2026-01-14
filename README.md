@@ -15,16 +15,9 @@ Welcome to the Typing Test Application - a web-based tool designed to help you i
 Here are some screenshots of the Typing Test Application in action:
 
 
-
-
 ### Typing Test Interface
 
-![Typing Test](./frontUI.png)
-
-
-### Results Page
-
-![Results Page](./Result.png)
+![Typing Test](./pic.png)
 
 _Description: Displays detailed results after completing a typing test._
 
